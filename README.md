@@ -207,6 +207,10 @@ travel — the cover tracks with near-zero leak).
 
 - Signed installer / packaged release.
 
+## Support Censr
+
+Censr is free and open source. If it saves your stream, you can [sponsor on GitHub](https://github.com/sponsors/toddkedwards) or [chip in on Ko-fi](https://ko-fi.com/toddkedwards).
+
 ## License
 
 GPL-2.0-or-later (OBS plugins link libobs, which is GPL). See [LICENSE](LICENSE).
